@@ -1,1 +1,1 @@
-Solution to crashlooping
+Solution to crashlooping: Run command: kubectl logs -l app=minecraft, review recent logs to find error. 
