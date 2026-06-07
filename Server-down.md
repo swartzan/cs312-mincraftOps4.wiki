@@ -1,1 +1,1 @@
-Solution to server down
+Solution to server down: Run command: kubectl logs -l app=minecraft, review recent logs to find error.
